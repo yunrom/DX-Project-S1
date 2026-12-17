@@ -1,0 +1,8 @@
+{
+  // Cloudflare Pages에 site/ 폴더를 정적 사이트로 배포한다.
+  // 배포: wrangler pages deploy  (프로젝트 폴더에서 실행)
+  // site/ 안의 파일만 올라간다. CSV·PDF·tools/는 배포되지 않는다.
+  "name": "theclass202",
+  "compatibility_date": "2026-12-15",
+  "pages_build_output_dir": "./site"
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" width="800" height="700">
+<g stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<g fill="#5e8f4e">
+<path d="M400 330 C390 220 330 120 250 60 C300 150 340 240 360 330Z"/>
+<path d="M420 330 C440 210 520 110 610 70 C540 160 480 250 455 330Z"/>
+<path d="M380 335 C320 260 220 220 130 225 C220 265 290 300 335 340Z"/>
+<path d="M440 335 C500 270 600 240 690 250 C600 285 530 315 480 345Z"/>
+</g>
+<g fill="#7fae63">
+<path d="M410 330 C405 230 420 120 440 30 C450 140 445 240 430 330Z"/>
+<path d="M395 335 C350 240 300 170 220 130 C290 200 330 270 360 340Z"/>
+<path d="M430 335 C470 250 540 180 640 150 C560 210 500 280 465 345Z"/>
+</g>
+<path d="M140 300 h170 l30 -40 h150 l20 40 h150 a14 14 0 0 1 14 14 v300 a14 14 0 0 1 -14 14 H140 a14 14 0 0 1 -14 -14 V314 a14 14 0 0 1 14 -14Z" fill="#e7cf9f"/>
+<path d="M126 360 H674 V614 a14 14 0 0 1 -14 14 H140 a14 14 0 0 1 -14 -14Z" fill="#f0dcb2"/>
+<path d="M126 360 H674" fill="none"/>
+</g>
+<path d="M170 400 C260 410 340 395 420 405" stroke="#c9ad78" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M170 430 C230 436 280 428 320 432" stroke="#c9ad78" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

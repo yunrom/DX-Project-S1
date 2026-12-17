@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>더클래스202 · 원데이클래스 플랫폼</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gasoek+One&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/collage.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="logo">THE CLASS<b>202</b></a>
+      <form class="header-search" id="headerSearch">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="클래스, 지역을 검색해 보세요">
+      </form>
+      <nav class="nav">
+        <a href="#/pass" data-nav="pass"><span class="label">카테고리 패스</span><span class="new-dot">N</span></a>
+        <a href="#/classes" data-nav="classes"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="label">전체 클래스</span></a>
+        <a href="#/my" data-nav="my"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span class="label">마이페이지</span><span class="badge hidden" id="myBadge"></span></a>
+        <span id="authArea"></span>
+        <div class="bell-wrap">
+          <button class="bell" id="bellBtn" aria-label="알림"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-dot hidden" id="bellDot"></span></button>
+          <div class="bell-pop hidden" id="bellPop"></div>
+        </div>
+      </nav>
+    </div>
+    <div class="container"><nav class="cat-nav" id="catNav"></nav></div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="logo">THE CLASS<b>202</b></span>
+      <p>원데이클래스 예약 플랫폼 프로토타입 · 5조 프로젝트</p>
+      <p>모든 클래스·회차·후기는 연습용 가상 데이터(주문 10만 건·추가 데이터 6종)를 바탕으로 만들었습니다. 실제 결제는 이루어지지 않습니다.</p>
+      <p>사진: Unsplash (무료 라이선스) · 각 사진의 작가는 클래스 상세 페이지에 표기</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- 데이터: tools/build_data.py · tools/build_photos.py 로 생성 -->
+  <script src="data/meta.js"></script>
+  <script src="data/classes.js"></script>
+  <script src="data/sessions.js"></script>
+  <script src="data/reviews.js"></script>
+  <script src="data/kpi.js"></script>
+  <script src="data/photos.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pass.js"></script>
+  <script src="js/decor.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Wrangler 캐시·계정 정보·임시 파일
+.wrangler/
+
+# 똑같은 내용의 중복 사본
+5조_class202_문제정의서 (1).pdf
+5조_class202_문제정의서 (2).pdf
+더클래스202_VOC - 06_VOC_정성데이터 (1).csv
+
+# 시스템·비밀 파일
+.env
+.env.*
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
